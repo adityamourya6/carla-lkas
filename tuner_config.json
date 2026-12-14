@@ -1,0 +1,1 @@
+{"s_min": 255, "s_max": 255, "sx_min": 51, "sx_max": 144, "l_min": 221, "l_max": 255, "roi_top_y": 321, "roi_top_left": 455, "roi_top_right": 762, "ctrl_k": 31, "ctrl_h": 43, "ctrl_rate": 4, "ctrl_ms": 60, "ctrl_hc": 40, "pid_kp": 39, "pid_ki": 10, "pid_kd": 350, "pid_rate": 5, "pid_ms": 60, "spd_limit": 20}
